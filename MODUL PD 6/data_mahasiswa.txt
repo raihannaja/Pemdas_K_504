@@ -1,0 +1,8 @@
+Nama: zulfa
+NIM: 969
+Program Studi: manajemen
+
+Nama: raihan
+NIM: 696
+Program Studi: informatika
+
